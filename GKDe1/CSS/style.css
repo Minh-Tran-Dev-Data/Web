@@ -1,0 +1,126 @@
+.container{
+    margin: 0 auto;
+    width: 960px;
+    font-family: 'Times New Roman', Times, serif;
+    height: 1000px;
+    display: grid;
+    grid-template-columns: 70% 30%;
+    grid-template-rows: 100px 300px 400px 100px;
+    grid-template-areas: 
+    "nav nav"
+    "header header"
+    "section aside"
+    "footer footer";
+}
+.nav{
+    grid-area: nav;
+    background-color: yellow;
+    
+}
+.header{
+    grid-area: header;
+
+}
+.aside {
+    grid-area:aside;
+    
+}
+.section {
+    grid-area:section;
+
+}
+.footer{
+    grid-area: footer;
+    background-color: aqua;
+}
+.nav{
+    font-family: Arial, Helvetica, sans-serif;
+   background-color: black;
+}
+.nav ul li {
+    list-style: none;
+}
+.nav ul {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    margin-top: 15px;
+    gap: 30px;
+}
+.nav ul li a {
+   text-decoration: none;
+   color: orange;
+}
+.nav ul li:hover a{
+    color: white;
+}
+.nav img{
+    height: 100px;
+    float: left;
+}
+.header{
+    background-image: url(../IMG/banner4.jpg);
+    background-repeat: no-repeat;
+    background-size: 960px;
+}
+.section{
+    display: flex;
+}
+.section .tb {
+    font-size: 13px;
+    font-family: 'Times New Roman', Times, serif;
+    height: 150px;
+    width: 250px;
+}
+table{
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+table th{
+    color: white;
+    background-color: red;
+}
+.section table th,td{
+    border: 1px solid black;
+    padding: 10px;
+    margin-bottom: 0px;
+}
+form{
+    width: 200px;
+    height: 300px;
+}
+form{
+    margin-top: 20px;
+}
+input,select{
+    width: 200px;
+}
+input,select{
+    margin-bottom: 8px;
+}
+form button{
+    padding: 8px 30px;
+    color: white;
+    background-color: green;
+}
+.aside button{
+    border: 2px solid red;
+    background-color: white;
+    color: red;
+    text-transform: uppercase;
+    
+}
+.aside img{
+    margin-left: 45px;
+}
+.aside .textcard {
+    font-size:15px;
+    text-align: center;
+    margin-right: 20px;
+}
+.aside button{
+    margin-left: 50px;
+}
+
+
