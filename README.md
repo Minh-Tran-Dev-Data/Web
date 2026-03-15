@@ -1,1 +1,8 @@
-# H-th-ng-c-ng-ngh-web
+📚 Web Development Notes
+
+HTML
+CSS
+Bootstrap
+JavaScript
+
+Practice exercises
